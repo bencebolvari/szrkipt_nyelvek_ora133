@@ -1,0 +1,1 @@
+# szrkipt_nyelvek_ora133
